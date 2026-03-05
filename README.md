@@ -19,3 +19,5 @@
 9.- solucion_simplificada_tarea1 (documento conjunto con todos los códigos)
 
 10.- student_habits_performance_dummies1.csv (base de datos necesaria para realizar los codigos)
+
+11.- rtarea es el proyecto de r
