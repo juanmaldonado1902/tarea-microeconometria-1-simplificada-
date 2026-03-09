@@ -1,0 +1,14 @@
+
+Estadisticas Descriptivas
+===================================================
+Statistic              N   Mean St. Dev. Min   Max 
+---------------------------------------------------
+exam_score           1,000 69.6   16.9   18.4 100.0
+study_hours_per_day  1,000 3.6    1.5    0.0   8.3 
+sleep_hours          1,000 6.5    1.2    3.2  10.0 
+attendance_rate      1,000 84.1   9.4    56.0 100.0
+female               1,000 0.5    0.5     0     1  
+social_media_hours   1,000 2.5    1.2    0.0   7.2 
+exercise_frequency   1,000 3.0    2.0     0     6  
+mental_health_rating 1,000 5.4    2.8     1    10  
+---------------------------------------------------
